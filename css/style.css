@@ -1,0 +1,56 @@
+@import "resets.css";
+@import "fonts.css";
+
+:root {
+    --bg-color: #fffcf7;
+    --surface: #ecf2e4;
+    --text-color: #30382d;
+    --text-color-2: #59684f;
+    --text-color-contrast: #fffcf7;
+    --primary: #83926e;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: sans-serif;
+}
+
+.topnav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 32px 48px;
+}
+
+.topnav ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    background-color: var(--surface);
+    padding: 12px 15px;
+    border-radius: 20px;
+}
+
+.topnav ul img {
+    width: 61px;
+    height: 61px;
+}
+
+#toggle-theme {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+}
+
+.logo {
+    color: var(--text-color-2);
+    font-size: 64px;
+    font-weight: bold;
+}
+
+.logo img  {
+    width: 50px;
+    vertical-align: top;
+}
