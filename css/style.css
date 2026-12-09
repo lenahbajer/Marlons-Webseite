@@ -1,3 +1,5 @@
+/*farben*/
+
 @import "resets.css";
 @import "fonts.css";
 
@@ -10,11 +12,14 @@
     --primary: #83926e;
 }
 
+/*hintergrund*/
+
 body {
     background-color: var(--bg-color);
     color: var(--text-color);
     font-family: sans-serif;
 }
+/*menueleiste*/
 
 .topnav{
     display: flex;
@@ -37,6 +42,7 @@ body {
     height: 61px;
 }
 
+/*sonne hintergrund*/
 #toggle-theme {
     background: none;
     border: none;
@@ -44,6 +50,7 @@ body {
     cursor: pointer;
 }
 
+/*logo*/
 .logo {
     color: var(--text-color-2);
     font-size: 64px;
@@ -53,4 +60,47 @@ body {
 .logo img  {
     width: 50px;
     vertical-align: top;
+}
+
+
+/*hero*/
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--surface);
+    padding: 0 79px;
+}
+
+.hero h1{
+    font-size: 250px;
+    line-height: 1;
+}
+
+.hero p {
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.hero img {
+    width: 572px;
+}
+
+/*button*/
+
+.button {
+    display: inline-block;
+    margin-top: 32px;
+    padding: 12px 40px;
+    background-color: var(--primary);
+    color: var(--text-color-contrast);
+    font-size: 32px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 10px;
+}
+
+.button:hover {
+    background-color: var(--text-color-2);
 }
