@@ -17,8 +17,15 @@
 body {
     background-color: var(--bg-color);
     color: var(--text-color);
-    font-family: sans-serif;
+    font-family: "Inter", sans-serif;
 }
+
+/*schrift*/
+
+h1, h2, .logo{
+    font-family: "Roboto", sans-serif;
+}
+
 /*menueleiste*/
 
 .topnav{
@@ -87,7 +94,7 @@ body {
     width: 572px;
 }
 
-/*button*/
+/*button Bilder von Marlon*/
 
 .button {
     display: inline-block;
