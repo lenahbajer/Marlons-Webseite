@@ -111,3 +111,40 @@ h1, h2, .logo{
 .button:hover {
     background-color: var(--text-color-2);
 }
+
+/*abschnitte*/
+
+section {
+    padding: 48px 75px;
+}
+
+h2 {
+    font-size: 64px;
+    margin-bottom: 48px;
+}
+
+/*Steckbrief*/
+
+.steckbrief {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 60px;
+}
+
+.karte {
+    background-color: var(--surface);
+    border-radius: 20px;
+    padding: 16px;
+    text-align: center;
+}
+
+.karte img {
+    width: 48px;
+    height: 48px;
+}
+
+.karte h3,
+.karte p {
+    font-size: 24px;
+    font-weight: normal;
+}
