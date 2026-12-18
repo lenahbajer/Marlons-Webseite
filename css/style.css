@@ -148,3 +148,19 @@ h2 {
     font-size: 24px;
     font-weight: normal;
 }
+
+/*accessoires*/
+
+#accessoires img {
+    display: block;
+    width: 740px;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+.beschriftung {
+    display: flex;
+    justify-content: space-between;
+    max-width: 740px;
+    margin: 16px auto 0;
+}
