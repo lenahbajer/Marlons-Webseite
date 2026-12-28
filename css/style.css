@@ -284,6 +284,8 @@ footer p {
 .nebeneinander img {
     width: 50%;
 }
-.nebeneinander .textbox {
+
+.nebeneinander .textbox,
+.marlon .textbox {
     background-color: var(--surface);
 }
