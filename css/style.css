@@ -261,3 +261,15 @@ footer p {
     font-weight: bold;
     color: var(--primary);
 }
+
+/*about me*/
+
+.hero .textbox {
+    font-size: 24px;
+    font-weight: normal;
+    max-width: 675px;
+    margin-top: 32px;
+    padding: 30px 45px;
+    background-color: var(--bg-color);
+    border-radius: 20px;
+}
