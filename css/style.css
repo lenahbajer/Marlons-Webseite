@@ -12,6 +12,18 @@
     --primary: #83926e;
 }
 
+
+/*farben dark mode*/
+[data-theme="dark"] {
+    --bg-color: #566451;
+    --surface: #343c35;
+    --text-color: #f5f3ed;
+    --text-color-2: #dde5d5;
+    --text-color-contrast: #1c201e;
+    --primary: #a7b69a;
+}
+
+
 /*hintergrund*/
 
 body {
