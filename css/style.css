@@ -66,6 +66,20 @@ h1, h2, .logo{
     height: 61px;
 }
 
+.topnav a {
+    display: block;
+    border-radius: 50%;
+}
+
+.topnav a.active {
+    outline: 3px solid var(--primary);
+    outline-offset: 2px;
+}
+
+.topnav a:hover {
+    opacity: 0.7;
+}
+
 /*sonne hintergrund*/
 #toggle-theme {
     background: none;
