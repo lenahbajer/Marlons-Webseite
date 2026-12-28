@@ -22,6 +22,11 @@
     --text-color-contrast: #1c201e;
     --primary: #a7b69a;
 }
+[data-theme="dark"] .topnav ul img,
+[data-theme="dark"] .logo img,
+[data-theme="dark"] .karte img {
+    filter: invert(1); /*kehrt farben schwarz weiss um*/
+}
 
 
 /*hintergrund*/
