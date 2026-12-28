@@ -189,3 +189,22 @@ figcaption{
     text-align: center;
     margin-top: 8px;
 }
+/*fotogalerie*/
+#galerie h3 {
+    font-size: 24px;
+    font-weight: normal;
+    margin: 32px 0 16px;
+}
+
+.galerie {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 60px;
+}
+
+.galerie img {
+    width: 100%;
+    aspect-ratio: 3/4;
+    object-fit: cover;
+    border-radius: 10px;
+}
