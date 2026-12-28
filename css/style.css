@@ -190,6 +190,17 @@ figcaption{
     margin-top: 8px;
 }
 /*fotogalerie*/
+#galerie {
+    background: linear-gradient(
+            var(--bg-color) 26%,
+            var(--surface) 26%,
+            var(--surface) 54%,
+            var(--bg-color) 54%,
+            var(--bg-color) 80%,
+            var(--surface) 80%
+    );
+}
+
 #galerie h3 {
     font-size: 24px;
     font-weight: normal;
@@ -207,4 +218,15 @@ figcaption{
     aspect-ratio: 3/4;
     object-fit: cover;
     border-radius: 10px;
+}
+
+/*footer*/
+footer {
+    padding: 32px 75px;
+}
+
+footer p {
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--primary);
 }
