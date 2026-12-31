@@ -24,10 +24,10 @@
 }
 [data-theme="dark"] .topnav ul img,
 [data-theme="dark"] .logo img,
-[data-theme="dark"] .karte img {
-    filter: invert(1); /*kehrt farben schwarz weiss um*/
+[data-theme="dark"] .karte img,
+    [data-theme="dark"] .info img {
+        filter: invert(1); /*kehrt farben schwarz weiss um*/
 }
-
 
 /*hintergrund*/
 
@@ -288,4 +288,24 @@ footer p {
 .nebeneinander .textbox,
 .marlon .textbox {
     background-color: var(--surface);
+}
+
+/*impressum*/
+.info {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 12px 16px;
+    margin-bottom: 24px;
+    background-color: var(--surface);
+    border-radius: 20px;
+}
+
+.nebeneinander .info img {
+    width: 61px;
+    height: 61px;
+}
+
+.textbox h3 {
+    margin-top: 16px;
 }
