@@ -22,11 +22,12 @@
     --text-color-contrast: #1c201e;
     --primary: #a7b69a;
 }
+
 [data-theme="dark"] .topnav ul img,
 [data-theme="dark"] .logo img,
 [data-theme="dark"] .karte img,
-    [data-theme="dark"] .info img {
-        filter: invert(1); /*kehrt farben schwarz weiss um*/
+[data-theme="dark"] .info img {
+    filter: invert(1); /*kehrt farben schwarz weiss um*/
 }
 
 /*hintergrund*/
@@ -39,13 +40,13 @@ body {
 
 /*schrift*/
 
-h1, h2, .logo{
+h1, h2, .logo {
     font-family: "Roboto", sans-serif;
 }
 
 /*menueleiste*/
 
-.topnav{
+.topnav {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -95,7 +96,7 @@ h1, h2, .logo{
     font-weight: bold;
 }
 
-.logo img  {
+.logo img {
     width: 50px;
     vertical-align: top;
 }
@@ -111,7 +112,7 @@ h1, h2, .logo{
     padding: 0 79px;
 }
 
-.hero h1{
+.hero h1 {
     font-size: 250px;
     line-height: 1;
 }
@@ -122,6 +123,7 @@ h1, h2, .logo{
 }
 
 .hero img {
+    align-self: flex-end;
     width: 572px;
 }
 
@@ -217,10 +219,11 @@ h2 {
     width: 100%;
 }
 
-figcaption{
+figcaption {
     text-align: center;
     margin-top: 8px;
 }
+
 /*fotogalerie*/
 #galerie {
     background: linear-gradient(
@@ -272,9 +275,12 @@ footer p {
     max-width: 675px;
     margin-top: 32px;
     padding: 30px 45px;
-    background-color: var(--bg-color);
+    background-color: var(--primary);
+    color: var(--text-color-contrast);
+    text-align: center;
     border-radius: 20px;
 }
+
 .nebeneinander {
     display: flex;
     align-items: center;
@@ -285,9 +291,29 @@ footer p {
     width: 50%;
 }
 
-.nebeneinander .textbox,
 .marlon .textbox {
-    background-color: var(--surface);
+    max-width: none;
+    margin: 0 0 32px;
+}
+
+section.nebeneinander {
+    padding-left: 0;
+    padding-bottom: 0;
+    padding-top: 0;
+}
+
+section.nebeneinander img {
+    align-self: flex-end;
+    width: 58%;
+    flex-shrink: 0;
+    margin-top: -16%; /*zieht das foto ins grüne band, wächst mit der fensterbreite*/
+}
+
+section.nebeneinander .textbox {
+    margin-left: -48px;
+    margin-top: 170px;
+    max-width: 610px;
+    padding: 76px 55px; /*innenabstand von text zu box-rand*/
 }
 
 /*impressum*/
@@ -297,7 +323,8 @@ footer p {
     gap: 16px;
     padding: 12px 16px;
     margin-bottom: 24px;
-    background-color: var(--surface);
+    background-color: var(--text-color-2);
+    color: var(--text-color-contrast);
     border-radius: 20px;
 }
 
@@ -308,6 +335,29 @@ footer p {
 
 .textbox h3 {
     margin-top: 16px;
+}
+
+#impressum {
+    background-color: var(--surface);
+}
+
+#impressum .nebeneinander {
+    align-items: center;
+    padding: 32px;
+    background-color: var(--primary);
+    border-radius: 20px;
+}
+
+#impressum .textbox {
+    text-align: left;
+}
+
+.info img {
+    filter: invert(1);
+}
+
+[data-theme="dark"] .info img {
+    filter: none;
 }
 
 /*kontaktformular*/
