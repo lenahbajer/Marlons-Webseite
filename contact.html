@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Kontakt - Marlon's Webseite</title>
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body data-theme="light">
+
+
+<!-- Header -->
+<nav class="topnav">
+    <div class="logo">marlon.<img src="img/icons/desktop/titel-hundepfote.png" alt=""/></div>
+
+
+    <ul>
+        <li>
+            <a href="index.html">
+                <img src="img/icons/desktop/hund.svg" alt="Startseite"/>
+            </a>
+        </li>
+
+        <li>
+            <a href="aboutme.html">
+                <img src="img/icons/desktop/person.svg" alt="Über mich"/>
+            </a>
+        </li>
+
+        <li>
+            <a href="contact.html" class="active">
+                <img src="img/icons/desktop/brief.svg" alt="Kontakt"/>
+            </a>
+        </li>
+
+        <li>
+            <button id="toggle-theme" aria-label="Thema umschalten">
+                <img src="img/icons/desktop/sonne-light-mode.svg" alt=""/>
+            </button>
+        </li>
+
+    </ul>
+
+</nav>
+
+<header class="hero">
+    <div>
+        <h1>Contact me</h1>
+        <p class="textbox">Schön, dass du da bist! Hast du eine Frage? Kontaktiere mich :)</p>
+    </div>
+    <img src="img/bilder-marlon/marlon-mit-hut.png" alt="Marlon mit Hut" />
+</header>
+
+<main>
+    <section>
+        <form class="kontaktformular" action="formular-sent.html" method="get">
+
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required />
+
+            <label for="email">E-Mail</label>
+            <input type="email" id="email" name="email" required />
+
+            <label for="nachricht">Nachricht</label>
+            <textarea id="nachricht" name="nachricht" rows="6" required></textarea>
+
+            <button type="submit" class="button">Nachricht senden</button>
+
+        </form>
+    </section>
+</main>
+
+
+<!--footer-->
+
+<footer>
+    <div class="logo">marlon.<img src="img/icons/desktop/titel-hundepfote.png" alt=""/></div>
+    <p>&copy; 2026 Lenah Bajer</p>
+</footer>
+
+<script src="js/theme-toggle.js" defer></script>
+
+</body>
+</html>

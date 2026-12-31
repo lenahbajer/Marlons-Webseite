@@ -309,3 +309,43 @@ footer p {
 .textbox h3 {
     margin-top: 16px;
 }
+
+/*kontaktformular*/
+
+.kontaktformular {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-width: 600px;
+}
+
+.kontaktformular label {
+    font-weight: bold;
+    margin-top: 16px;
+}
+
+.kontaktformular input,
+.kontaktformular textarea {
+    padding: 12px;
+    font-size: 16px;
+    font-family: inherit;
+    color: var(--text-color);
+    background-color: var(--surface);
+    border: 1px solid var(--text-color-2);
+    border-radius: 10px;
+}
+
+.kontaktformular input:focus,
+.kontaktformular textarea:focus {
+    outline: 2px solid var(--primary);
+}
+
+.kontaktformular textarea {
+    resize: vertical; /*vergrössern des feldes in vertikale richtung*/
+}
+
+.kontaktformular button {
+    align-self: flex-start;
+    border: none;
+    cursor: pointer; /*hand statt pfeil cursor-->button klickbar*/
+}
