@@ -337,21 +337,20 @@ section.nebeneinander .textbox {
 
 #impressum .nebeneinander {
     align-items: center;
-    padding: 32px;
+    justify-content: center;
+    gap: 96px;
+    padding: 64px;
     background-color: var(--primary);
     border-radius: 20px;
 }
-
 #impressum .textbox {
     text-align: left;
+    margin-top: 0;
+    padding: 0;
 }
 
-.info img {
-    filter: invert(1);
-}
-
-[data-theme="dark"] .info img {
-    filter: none;
+#impressum .textbox h3:first-child {
+    margin-top: 0;
 }
 
 /*kontaktformular*/
