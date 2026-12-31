@@ -72,11 +72,6 @@ h1, h2, .logo {
     border-radius: 50%;
 }
 
-.topnav a.active {
-    outline: 3px solid var(--primary);
-    outline-offset: 2px;
-}
-
 .topnav a:hover {
     opacity: 0.7;
 }
@@ -304,9 +299,8 @@ section.nebeneinander {
 
 section.nebeneinander img {
     align-self: flex-end;
-    width: 58%;
-    flex-shrink: 0;
-    margin-top: -16%; /*zieht das foto ins grüne band, wächst mit der fensterbreite*/
+    margin-top: -222px; /*der negative Abstand zieht das Foto 222px nach oben ins grüne Band*/
+    width: 795px;
 }
 
 section.nebeneinander .textbox {
